@@ -1,0 +1,22 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1760168959.930980   12552 alts_credentials.cc:93] ALTS creds ignored. Not running on GCP and untrusted ALTS is not enabled.
+DEBUG_RAW_OUTPUT_START
+1. Which of the following methods is NOT a standard way to install Python on a system?
+A. Downloading and running the official installer from python.org
+B. Using a package manager like Anaconda
+C. Directly modifying the system's core operating system files
+D. Using a distribution-specific package manager like apt (Linux) or brew (macOS)
+
+2. After launching Jupyter Notebook, what is the primary purpose of the Jupyter Notebook interface?
+A. To directly execute Python code without creating files.
+B. To manage and create new notebooks and other project files within a browser-based environment.
+C. To automatically convert Python code into executable files.
+D. To serve as a text editor for writing Python scripts.
+
+3. Which file format is commonly used for exporting a Jupyter Notebook for sharing and preserving the interactive elements of the notebook?
+A. .py
+B. .txt
+C. .pdf
+D. .ipynb
+DEBUG_RAW_OUTPUT_END
+{"success": true, "inserted": 3, "vault_id": 12, "module_id": 13, "questions": ["Which of the following methods is NOT a standard way to install Python on a system?", "After launching Jupyter Notebook, what is the primary purpose of the Jupyter Notebook interface?", "Which file format is commonly used for exporting a Jupyter Notebook for sharing and preserving the interactive elements of the notebook?"]}
